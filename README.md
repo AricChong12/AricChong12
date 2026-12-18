@@ -26,7 +26,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role Interested</h3><p>Network Engineer · Full-Stack Web Developer · Red Teamer</p></td>
+<td width="33%" valign="top"><h3>Role Interested</h3><p>Network Engineer · Full-Stack Web Developer · SOC Analyst · Penetration Tester</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>50+ repositories · 3 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>500+ contributions · Always active</p></td>
 </tr>
