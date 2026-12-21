@@ -4,7 +4,7 @@
 <tr>
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · aricchong12</sub></p>
-<h1>Zin Wen (0xAR1X)</h1>
+<h1>Zin Wen (Aric12)</h1>
 <h2>Aspiring AI SNOC Engineer</h2>
 <p><strong>Building, Automating, Intelligentizing and Securing Network Systems</strong></p>
 <p>Network & Cybersecurity | Community & Event Operations, Challenge Creator | Hackathons & CTF</p>
